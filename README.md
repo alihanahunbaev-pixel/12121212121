@@ -50,7 +50,9 @@ Some features are only partially implemented. The main focus of the current prot
 *This screenshot shows the player's ship exploring the open ocean. It demonstrates the 3D environment, ocean, ship model and camera perspective.*
 
 ### Screenshot 2 – Ship Combat
-
+p align="center">
+  <img src="Пиратская битва в открытом море.png" alt="главная панель игры " width="400" />
+</p>
 
 
 *This screenshot shows the ship's cannon during a pirate encounter. It represents the planned combat gameplay and the defensive mechanics.*
